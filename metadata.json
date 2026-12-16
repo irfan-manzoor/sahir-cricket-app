@@ -1,0 +1,6 @@
+{
+  "name": "OverLog — Cricket Scoring Engine",
+  "description": "Event-sourced cricket scoring state engine, rule validator, infinite undo/redo timeline editor, and interactive test harness for T20, ODI, and Custom Overs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
